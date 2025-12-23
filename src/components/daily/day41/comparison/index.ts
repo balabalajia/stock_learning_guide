@@ -1,0 +1,2 @@
+export { YearlyComparison } from './YearlyComparison';
+
